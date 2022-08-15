@@ -1,0 +1,5 @@
+# Welcome to the rodrigorhis wiki!
+## Here I'll write all my toughts and things that I'm thinking about the network programability. My idea is to share everything tough step I found in this path to learning more about python in network environment.
+
+In order to help you and me, of course to improve our knowledges about this kind of new world, I'll let everything registered here for you guys an for my memory ('cause I haven't enough space to remember of everything :D ). 
+Currently I'm working in a project to raise a monitoring environment using Zabbix server plus Grafana. Looking deep to this, I've realized that we have lots of opportunities to automatize some proccess that today is much more manually (spending lots of time in simple tasks), that I can put in a "trail" and let our machines deal with this, instead of our coworkers.
